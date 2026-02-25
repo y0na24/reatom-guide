@@ -1,0 +1,54 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "language_ru": "Ru",
+  "language_en": "En",
+  "header": {
+    "home": "Home",
+    "dnd": "DnD"
+  },
+  "homePage": {
+    "failedToLoadUsers": "Failed to load users",
+    "title": "Users"
+  },
+  "dndBoardPage": {
+    "title": "DnD Board"
+  },
+  "errorScreen": {
+    "loadingError": "Loading error"
+  },
+  "userCard": {
+    "viewProfile": "View Profile"
+  },
+  "userProfile": {
+    "name": "Name",
+    "enterYourName": "Enter your name",
+    "email": "Email",
+    "enterYourEmail": "Enter your email",
+    "phone": "Phone",
+    "enterYourPhone": "Enter your phone",
+    "emailNotifications": "Email notifications",
+    "smsNotifications": "SMS notifications",
+    "pushNotifications": "Push notifications",
+    "save": "Save"
+  },
+  "roleSelect": {
+    "role": "Role",
+    "selectARole": "Select a role"
+  },
+  "roles": {
+    "developer": "Developer",
+    "manager": "Manager",
+    "designer": "Designer",
+    "other": "Other"
+  },
+  "userSearchInput": {
+    "searchByName": "Search by name..."
+  },
+  "roleCombobox": {
+    "filterByRole": "Filter by role..."
+  },
+  "userRoute": {
+    "userUpdatedSuccessfully": "User updated successfully"
+  },
+  "howAreYou": "How are you?"
+}

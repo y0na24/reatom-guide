@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John",
+      "email": "john.doe@example.com",
+      "phone": "+1 234 567 8900",
+      "role": "designer",
+      "notify_email": true,
+      "notify_sms": false,
+      "notify_push": true,
+      "body": {
+        "name": "John",
+        "email": "john.doe@example.com",
+        "phone": "+1 234 567 8900",
+        "role": "designer",
+        "notify_email": true,
+        "notify_sms": false,
+        "notify_push": true,
+        "id": "1"
+      }
+    },
+    {
+      "id": "2",
+      "name": "Jane",
+      "email": "jane.smith@example.com",
+      "phone": "+1 234 567 8901",
+      "role": "manager",
+      "notify_email": true,
+      "notify_sms": true,
+      "notify_push": false,
+      "body": {
+        "name": "Jane",
+        "email": "jane.smith@example.com",
+        "phone": "+1 234 567 8901",
+        "role": "manager",
+        "notify_email": true,
+        "notify_sms": true,
+        "notify_push": false,
+        "id": "2"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Bob Wilson",
+      "email": "bob.wilson@example.com",
+      "phone": "+1 234 567 8902",
+      "role": "manager",
+      "notify_email": false,
+      "notify_sms": false,
+      "notify_push": true
+    },
+    {
+      "id": "4",
+      "name": "Alice Brown",
+      "email": "alice.brown@example.com",
+      "phone": "+1 234 567 8903",
+      "role": "developer",
+      "notify_email": true,
+      "notify_sms": false,
+      "notify_push": false
+    },
+    {
+      "id": "5",
+      "name": "Charlie Davis",
+      "email": "charlie.davis@example.com",
+      "phone": "+1 234 567 8904",
+      "role": "other",
+      "notify_email": true,
+      "notify_sms": true,
+      "notify_push": true
+    },
+    {
+      "id": "6",
+      "name": "Diana",
+      "email": "diana.prince@example.com",
+      "phone": "+1 234 567 8905",
+      "role": "manager",
+      "notify_email": true,
+      "notify_sms": false,
+      "notify_push": true,
+      "body": {
+        "name": "Diana",
+        "email": "diana.prince@example.com",
+        "phone": "+1 234 567 8905",
+        "role": "manager",
+        "notify_email": true,
+        "notify_sms": true,
+        "notify_push": true,
+        "id": "6"
+      }
+    },
+    {
+      "id": "7",
+      "name": "Ethan Hunt",
+      "email": "ethan.hunt@example.com",
+      "phone": "+1 234 567 8906",
+      "role": "developer",
+      "notify_email": false,
+      "notify_sms": true,
+      "notify_push": true
+    },
+    {
+      "id": "8",
+      "name": "Fiona Green",
+      "email": "fiona.green@example.com",
+      "phone": "+1 234 567 8907",
+      "role": "designer",
+      "notify_email": true,
+      "notify_sms": true,
+      "notify_push": false
+    },
+    {
+      "id": "9",
+      "name": "George Miller",
+      "email": "george.miller@example.com",
+      "phone": "+1 234 567 8908",
+      "role": "developer",
+      "notify_email": true,
+      "notify_sms": false,
+      "notify_push": true
+    }
+  ]
+}

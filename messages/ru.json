@@ -1,0 +1,54 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "language_ru": "Ru",
+  "language_en": "En",
+  "header": {
+    "home": "Главная",
+    "dnd": "ДнД"
+  },
+  "homePage": {
+    "failedToLoadUsers": "Не удалось загрузить пользователей.",
+    "title": "Пользователи"
+  },
+  "dndBoardPage": {
+    "title": "Доска DnD"
+  },
+  "errorScreen": {
+    "loadingError": "Ошибка загрузки"
+  },
+  "userCard": {
+    "viewProfile": "Посмотреть профиль"
+  },
+  "userProfile": {
+    "name": "Имя",
+    "enterYourName": "Введите ваше имя",
+    "email": "Электронная почта",
+    "enterYourEmail": "Введите свой адрес электронной почты",
+    "phone": "Телефон",
+    "enterYourPhone": "Введите свой телефон",
+    "emailNotifications": "Уведомления по электронной почте",
+    "smsNotifications": "SMS-уведомления",
+    "pushNotifications": "Push-уведомления",
+    "save": "Сохранять"
+  },
+  "roleSelect": {
+    "role": "Роль",
+    "selectARole": "Выберите роль"
+  },
+  "roles": {
+    "developer": "Разработчик",
+    "manager": "Менеджер",
+    "designer": "Дизайнер",
+    "other": "Другой"
+  },
+  "userSearchInput": {
+    "searchByName": "Поиск по имени..."
+  },
+  "roleCombobox": {
+    "filterByRole": "Фильтр по роли..."
+  },
+  "userRoute": {
+    "userUpdatedSuccessfully": "Пользователь успешно обновлён"
+  },
+  "howAreYou": "Как вы?"
+}
