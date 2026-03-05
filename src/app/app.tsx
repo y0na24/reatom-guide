@@ -1,23 +1,33 @@
-import { HomePage } from "../pages/home/home.page";
-import { UserPage } from "../pages/user/user.page";
 import { reatomComponent } from "@reatom/react";
-import { homeRoute } from "../pages/home/home.route";
-import { userRoute } from "../pages/user/user.route";
-import { Toaster } from "sonner";
+import { AppShell } from "@mantine/core";
 import { Header } from "./header";
-import { localeAtom } from "../shared/locale";
+import { counterRoute } from "@/pages/counter/counter.route";
+import { CounterPage } from "@/pages/counter/counter.page";
+import { pokemonsActionRoute } from "@/pages/pokemons-action/pokemons-action.route";
+import { PokemonsActionPage } from "@/pages/pokemons-action/pokemons-action.page";
+import { pokemonsSearchRoute } from "@/pages/pokemons-search/pokemons-search.route";
+import { PokemonsSearchPage } from "@/pages/pokemons-search/pokemons-search.page";
+import { taskListRoute } from "@/pages/task-list/task-list.route";
+import { TaskListPage } from "@/pages/task-list/task-list.page";
+import { postLikeRoute } from "@/pages/post-like/post-like.route";
+import { PostLikePage } from "@/pages/post-like/post-like.page";
+import { workflowMonitoringRoute } from "@/pages/workflow-monitoring/workflow-monitoring.route";
+import { WorkflowMonitoring } from "@/pages/workflow-monitoring/workflow-monitoring";
 
 export const App = reatomComponent(() => {
-  localeAtom();
-
   return (
-    <div className="flex min-h-screen flex-col">
-      <Header />
-      <main className="flex-1">
-        {homeRoute.exact() && <HomePage />}
-        {userRoute() && <UserPage />}
-      </main>
-      <Toaster duration={1000} richColors position="bottom-right" />
-    </div>
+    <AppShell header={{ height: 56 }} padding="md">
+      <AppShell.Header>
+        <Header />
+      </AppShell.Header>
+      <AppShell.Main>
+        {counterRoute.exact() && <CounterPage />}
+        {pokemonsActionRoute.exact() && <PokemonsActionPage />}
+        {pokemonsSearchRoute.exact() && <PokemonsSearchPage />}
+        {taskListRoute.exact() && <TaskListPage />}
+        {postLikeRoute.exact() && <PostLikePage />}
+        {workflowMonitoringRoute.exact() && <WorkflowMonitoring />}
+      </AppShell.Main>
+    </AppShell>
   );
 });

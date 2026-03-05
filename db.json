@@ -1,124 +1,607 @@
 {
   "users": [
     {
-      "id": "1",
       "name": "John",
       "email": "john.doe@example.com",
       "phone": "+1 234 567 8900",
-      "role": "designer",
-      "notify_email": true,
-      "notify_sms": false,
-      "notify_push": true,
-      "body": {
-        "name": "John",
-        "email": "john.doe@example.com",
-        "phone": "+1 234 567 8900",
-        "role": "designer",
-        "notify_email": true,
-        "notify_sms": false,
-        "notify_push": true,
-        "id": "1"
-      }
+      "role": "Developer",
+      "notifyEmail": true,
+      "notifySms": false,
+      "notifyPush": false,
+      "id": "1"
     },
     {
-      "id": "2",
       "name": "Jane",
       "email": "jane.smith@example.com",
       "phone": "+1 234 567 8901",
-      "role": "manager",
-      "notify_email": true,
-      "notify_sms": true,
-      "notify_push": false,
-      "body": {
-        "name": "Jane",
-        "email": "jane.smith@example.com",
-        "phone": "+1 234 567 8901",
-        "role": "manager",
-        "notify_email": true,
-        "notify_sms": true,
-        "notify_push": false,
-        "id": "2"
-      }
+      "role": "Developer",
+      "notifyEmail": false,
+      "notifySms": false,
+      "notifyPush": false,
+      "id": "2"
     },
     {
       "id": "3",
       "name": "Bob Wilson",
       "email": "bob.wilson@example.com",
       "phone": "+1 234 567 8902",
-      "role": "manager",
-      "notify_email": false,
-      "notify_sms": false,
-      "notify_push": true
+      "role": "Manager",
+      "notifyEmail": false,
+      "notifySms": false,
+      "notifyPush": true
     },
     {
       "id": "4",
       "name": "Alice Brown",
       "email": "alice.brown@example.com",
       "phone": "+1 234 567 8903",
-      "role": "developer",
-      "notify_email": true,
-      "notify_sms": false,
-      "notify_push": false
+      "role": "Developer",
+      "notifyEmail": true,
+      "notifySms": false,
+      "notifyPush": false
     },
     {
-      "id": "5",
       "name": "Charlie Davis",
       "email": "charlie.davis@example.com",
       "phone": "+1 234 567 8904",
-      "role": "other",
-      "notify_email": true,
-      "notify_sms": true,
-      "notify_push": true
+      "role": "Designer",
+      "notifyEmail": true,
+      "notifySms": true,
+      "notifyPush": true,
+      "id": "5"
     },
     {
-      "id": "6",
       "name": "Diana",
       "email": "diana.prince@example.com",
       "phone": "+1 234 567 8905",
-      "role": "manager",
-      "notify_email": true,
-      "notify_sms": false,
-      "notify_push": true,
-      "body": {
-        "name": "Diana",
-        "email": "diana.prince@example.com",
-        "phone": "+1 234 567 8905",
-        "role": "manager",
-        "notify_email": true,
-        "notify_sms": true,
-        "notify_push": true,
-        "id": "6"
-      }
+      "role": "Manager",
+      "notifyEmail": false,
+      "notifySms": false,
+      "notifyPush": false,
+      "id": "6"
     },
     {
       "id": "7",
       "name": "Ethan Hunt",
       "email": "ethan.hunt@example.com",
       "phone": "+1 234 567 8906",
-      "role": "developer",
-      "notify_email": false,
-      "notify_sms": true,
-      "notify_push": true
+      "role": "Developer",
+      "notifyEmail": false,
+      "notifySms": true,
+      "notifyPush": true
     },
     {
       "id": "8",
       "name": "Fiona Green",
       "email": "fiona.green@example.com",
       "phone": "+1 234 567 8907",
-      "role": "designer",
-      "notify_email": true,
-      "notify_sms": true,
-      "notify_push": false
+      "role": "Designer",
+      "notifyEmail": true,
+      "notifySms": true,
+      "notifyPush": false
     },
     {
       "id": "9",
       "name": "George Miller",
       "email": "george.miller@example.com",
       "phone": "+1 234 567 8908",
-      "role": "developer",
-      "notify_email": true,
-      "notify_sms": false,
-      "notify_push": true
+      "role": "Developer",
+      "notifyEmail": true,
+      "notifySms": false,
+      "notifyPush": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "task_id": "TSK-001",
+      "name": "Analyze project requirements",
+      "team": "Design",
+      "url": "https://example.com/tasks/1",
+      "status": "done",
+      "xlsx_date": "2026-01-20",
+      "created_at": "2026-01-20T08:00:00Z",
+      "updated_at": "2026-01-20T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "task_id": "TSK-002",
+      "name": "Design database schema",
+      "team": "Backend",
+      "url": "https://example.com/tasks/2",
+      "status": "done",
+      "xlsx_date": "2026-01-21",
+      "created_at": "2026-01-21T09:00:00Z",
+      "updated_at": "2026-01-21T11:30:00Z"
+    },
+    {
+      "id": "3",
+      "task_id": "TSK-003",
+      "name": "Implement API endpoints",
+      "team": "Backend",
+      "url": "https://example.com/tasks/3",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-22",
+      "created_at": "2026-01-22T10:00:00Z",
+      "updated_at": "2026-01-24T14:20:00Z"
+    },
+    {
+      "id": "4",
+      "task_id": "TSK-004",
+      "name": "Frontend integration",
+      "team": "Frontend",
+      "url": "https://example.com/tasks/4",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-23",
+      "created_at": "2026-01-23T11:00:00Z",
+      "updated_at": "2026-01-24T15:00:00Z"
+    },
+    {
+      "id": "5",
+      "task_id": "TSK-005",
+      "name": "Write unit tests",
+      "team": "QA",
+      "url": "https://example.com/tasks/5",
+      "status": "backlog",
+      "xlsx_date": "2026-01-25",
+      "created_at": "2026-01-24T09:00:00Z",
+      "updated_at": "2026-01-24T09:00:00Z"
+    },
+    {
+      "id": "6",
+      "task_id": "TSK-006",
+      "name": "Documentation",
+      "team": "Frontend",
+      "url": "https://example.com/tasks/6",
+      "status": "backlog",
+      "xlsx_date": "2026-01-26",
+      "created_at": "2026-01-24T10:00:00Z",
+      "updated_at": "2026-01-24T10:00:00Z"
+    },
+    {
+      "id": "7",
+      "task_id": "TSK-007",
+      "name": "Performance optimization",
+      "team": "Backend",
+      "url": "https://example.com/tasks/7",
+      "status": "backlog",
+      "xlsx_date": "2026-01-27",
+      "created_at": "2026-01-24T11:00:00Z",
+      "updated_at": "2026-01-24T11:00:00Z"
+    },
+    {
+      "id": "8",
+      "task_id": "TSK-008",
+      "name": "Setup CI/CD pipeline",
+      "team": "Devops",
+      "url": "https://example.com/tasks/8",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-22",
+      "created_at": "2026-01-22T14:00:00Z",
+      "updated_at": "2026-01-24T12:00:00Z"
+    },
+    {
+      "id": "9",
+      "task_id": "TSK-009",
+      "name": "Security audit",
+      "team": "QA",
+      "url": "https://example.com/tasks/9",
+      "status": "backlog",
+      "xlsx_date": "2026-01-28",
+      "created_at": "2026-01-24T13:00:00Z",
+      "updated_at": "2026-01-24T13:00:00Z"
+    },
+    {
+      "id": "10",
+      "task_id": "TSK-010",
+      "name": "User acceptance testing",
+      "team": "QA",
+      "url": "https://example.com/tasks/10",
+      "status": "backlog",
+      "xlsx_date": "2026-01-30",
+      "created_at": "2026-01-24T14:00:00Z",
+      "updated_at": "2026-01-24T14:00:00Z"
+    },
+    {
+      "id": "11",
+      "task_id": "TSK-011",
+      "name": "Refactor state management",
+      "team": "Frontend",
+      "url": "https://example.com/tasks/11",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-24",
+      "created_at": "2026-01-24T15:00:00Z",
+      "updated_at": "2026-01-24T15:00:00Z"
+    },
+    {
+      "id": "12",
+      "task_id": "TSK-012",
+      "name": "Migrate to PostgreSQL",
+      "team": "Backend",
+      "url": "https://example.com/tasks/12",
+      "status": "backlog",
+      "xlsx_date": "2026-02-01",
+      "created_at": "2026-01-24T15:10:00Z",
+      "updated_at": "2026-01-24T15:10:00Z"
+    },
+    {
+      "id": "13",
+      "task_id": "TSK-013",
+      "name": "Update brand identity",
+      "team": "Design",
+      "url": "https://example.com/tasks/13",
+      "status": "done",
+      "xlsx_date": "2026-01-15",
+      "created_at": "2026-01-10T09:00:00Z",
+      "updated_at": "2026-01-15T12:00:00Z"
+    },
+    {
+      "id": "14",
+      "task_id": "TSK-014",
+      "name": "Configure Kubernetes cluster",
+      "team": "Devops",
+      "url": "https://example.com/tasks/14",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-25",
+      "created_at": "2026-01-24T15:20:00Z",
+      "updated_at": "2026-01-24T15:20:00Z"
+    },
+    {
+      "id": "15",
+      "task_id": "TSK-015",
+      "name": "Load testing",
+      "team": "QA",
+      "url": "https://example.com/tasks/15",
+      "status": "backlog",
+      "xlsx_date": "2026-02-05",
+      "created_at": "2026-01-24T15:30:00Z",
+      "updated_at": "2026-01-24T15:30:00Z"
+    },
+    {
+      "id": "16",
+      "task_id": "TSK-016",
+      "name": "Create landing page",
+      "team": "Frontend",
+      "url": "https://example.com/tasks/16",
+      "status": "done",
+      "xlsx_date": "2026-01-18",
+      "created_at": "2026-01-15T08:00:00Z",
+      "updated_at": "2026-01-18T16:00:00Z"
+    },
+    {
+      "id": "17",
+      "task_id": "TSK-017",
+      "name": "API documentation",
+      "team": "Backend",
+      "url": "https://example.com/tasks/17",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-26",
+      "created_at": "2026-01-24T15:40:00Z",
+      "updated_at": "2026-01-24T15:40:00Z"
+    },
+    {
+      "id": "18",
+      "task_id": "TSK-018",
+      "name": "Mobile app UI mockup",
+      "team": "Design",
+      "url": "https://example.com/tasks/18",
+      "status": "backlog",
+      "xlsx_date": "2026-02-10",
+      "created_at": "2026-01-24T15:50:00Z",
+      "updated_at": "2026-01-24T15:50:00Z"
+    },
+    {
+      "id": "19",
+      "task_id": "TSK-019",
+      "name": "Security patch deployment",
+      "team": "Devops",
+      "url": "https://example.com/tasks/19",
+      "status": "done",
+      "xlsx_date": "2026-01-22",
+      "created_at": "2026-01-20T10:00:00Z",
+      "updated_at": "2026-01-22T11:00:00Z"
+    },
+    {
+      "id": "20",
+      "task_id": "TSK-020",
+      "name": "Automated regression tests",
+      "team": "QA",
+      "url": "https://example.com/tasks/20",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-27",
+      "created_at": "2026-01-24T16:00:00Z",
+      "updated_at": "2026-01-24T16:00:00Z"
+    },
+    {
+      "id": "21",
+      "task_id": "TSK-021",
+      "name": "GraphQL integration",
+      "team": "Backend",
+      "url": "https://example.com/tasks/21",
+      "status": "backlog",
+      "xlsx_date": "2026-02-15",
+      "created_at": "2026-01-24T16:10:00Z",
+      "updated_at": "2026-01-24T16:10:00Z"
+    },
+    {
+      "id": "22",
+      "task_id": "TSK-022",
+      "name": "Dark mode implementation",
+      "team": "Frontend",
+      "url": "https://example.com/tasks/22",
+      "status": "backlog",
+      "xlsx_date": "2026-02-20",
+      "created_at": "2026-01-24T16:20:00Z",
+      "updated_at": "2026-01-24T16:20:00Z"
+    },
+    {
+      "id": "23",
+      "task_id": "TSK-023",
+      "name": "Infrastructure as Code",
+      "team": "Devops",
+      "url": "https://example.com/tasks/23",
+      "status": "backlog",
+      "xlsx_date": "2026-03-01",
+      "created_at": "2026-01-24T16:30:00Z",
+      "updated_at": "2026-01-24T16:30:00Z"
+    },
+    {
+      "id": "24",
+      "task_id": "TSK-024",
+      "name": "User interview summary",
+      "team": "Design",
+      "url": "https://example.com/tasks/24",
+      "status": "done",
+      "xlsx_date": "2026-01-12",
+      "created_at": "2026-01-05T14:00:00Z",
+      "updated_at": "2026-01-12T17:00:00Z"
+    },
+    {
+      "id": "25",
+      "task_id": "TSK-025",
+      "name": "Cross-browser testing",
+      "team": "QA",
+      "url": "https://example.com/tasks/25",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-28",
+      "created_at": "2026-01-24T16:40:00Z",
+      "updated_at": "2026-01-24T16:40:00Z"
+    },
+    {
+      "id": "26",
+      "task_id": "TSK-026",
+      "name": "Microservices orchestration",
+      "team": "Backend",
+      "url": "https://example.com/tasks/26",
+      "status": "backlog",
+      "xlsx_date": "2026-03-10",
+      "created_at": "2026-01-24T16:50:00Z",
+      "updated_at": "2026-01-24T16:50:00Z"
+    },
+    {
+      "id": "27",
+      "task_id": "TSK-027",
+      "name": "Service worker implementation",
+      "team": "Frontend",
+      "url": "https://example.com/tasks/27",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-29",
+      "created_at": "2026-01-24T17:00:00Z",
+      "updated_at": "2026-01-24T17:00:00Z"
+    },
+    {
+      "id": "28",
+      "task_id": "TSK-028",
+      "name": "Logo redesign",
+      "team": "Design",
+      "url": "https://example.com/tasks/28",
+      "status": "backlog",
+      "xlsx_date": "2026-03-15",
+      "created_at": "2026-01-24T17:10:00Z",
+      "updated_at": "2026-01-24T17:10:00Z"
+    },
+    {
+      "id": "29",
+      "task_id": "TSK-029",
+      "name": "Prometheus monitoring setup",
+      "team": "Devops",
+      "url": "https://example.com/tasks/29",
+      "status": "in_progress",
+      "xlsx_date": "2026-01-30",
+      "created_at": "2026-01-24T17:20:00Z",
+      "updated_at": "2026-01-24T17:20:00Z"
+    },
+    {
+      "id": "30",
+      "task_id": "TSK-030",
+      "name": "Accessibility audit",
+      "team": "QA",
+      "url": "https://example.com/tasks/30",
+      "status": "backlog",
+      "xlsx_date": "2026-03-20",
+      "created_at": "2026-01-24T17:30:00Z",
+      "updated_at": "2026-01-24T17:30:00Z"
+    }
+  ],
+  "stats": [
+    {
+      "id": "summary",
+      "totalTasks": 30,
+      "byStatus": {
+        "backlog": 14,
+        "in_progress": 10,
+        "done": 6
+      },
+      "teams": [
+        "Backend",
+        "Frontend",
+        "Design",
+        "Devops",
+        "QA"
+      ],
+      "byMonth": [
+        {
+          "month": "2026-01",
+          "backlog": 6,
+          "in_progress": 9,
+          "done": 6,
+          "total": 21
+        },
+        {
+          "month": "2026-02",
+          "backlog": 4,
+          "in_progress": 0,
+          "done": 0,
+          "total": 4
+        },
+        {
+          "month": "2026-03",
+          "backlog": 4,
+          "in_progress": 0,
+          "done": 0,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "pokemons": [
+    {
+      "id": "1",
+      "name": "bulbasaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+      "types": [
+        "grass",
+        "poison"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "ivysaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+      "types": [
+        "grass",
+        "poison"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "venusaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+      "types": [
+        "grass",
+        "poison"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "charmander",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+      "types": [
+        "fire"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "charmeleon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+      "types": [
+        "fire"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "charizard",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+      "types": [
+        "fire",
+        "flying"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+      "types": [
+        "water"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "wartortle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+      "types": [
+        "water"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "blastoise",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+      "types": [
+        "water"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "caterpie",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+      "types": [
+        "bug"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "metapod",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png",
+      "types": [
+        "bug"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "weedle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png",
+      "types": [
+        "bug",
+        "poison"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "kakuna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/14.png",
+      "types": [
+        "bug",
+        "poison"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "beedrill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png",
+      "types": [
+        "bug",
+        "poison"
+      ]
+    }
+  ],
+  "todos": [],
+  "posts": [
+    {
+      "id": "1",
+      "author": "Alex",
+      "caption": "Sunset in the mountains",
+      "image": "https://picsum.photos/seed/reatom/600/400",
+      "liked": false
     }
   ]
 }
