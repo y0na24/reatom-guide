@@ -1,1 +1,1 @@
-EXPORT_LABEL = "Exprot"
+EXPORT_LABEL = "Export"
