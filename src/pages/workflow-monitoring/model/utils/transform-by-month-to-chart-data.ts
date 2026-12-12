@@ -23,6 +23,7 @@ export function transformByMonthToChartData(
   return byMonth.map((item, index) => {
     const date = new Date(item.month);
     const monthName = date.toLocaleDateString("en-US", {
+      timeZone: "UTC",
       month: "short",
       year: "numeric",
     });
